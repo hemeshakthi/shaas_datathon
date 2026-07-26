@@ -1,0 +1,74 @@
+{
+  "app": {
+    "title": "IKE — ಅಪರಾಧ ವಿಶ್ಲೇಷಣೆ ವೇದಿಕೆ"
+  },
+  "nav": {
+    "section": "ನ್ಯಾವಿಗೇಷನ್",
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "timeline": "ಟೈಮ್‌ಲೈನ್",
+    "replay": "ಮರುಪ್ಲೇ",
+    "reasoningLedger": "ತರ್ಕ ಲೆಡ್ಜರ್",
+    "chat": "ಚಾಟ್",
+    "weakAssumptions": "ದುರ್ಬಲ ಊಹೆಗಳು",
+    "evidenceViewer": "ಸಾಕ್ಷ್ಯ ವೀಕ್ಷಕ",
+    "phoneForensics": "ಫೋನ್ ಫೊರೆನ್ಸಿಕ್ಸ್",
+    "callAnalysis": "ಕರೆ ವಿಶ್ಲೇಷಣೆ",
+    "cctvViewer": "ಸಿಸಿಟಿವಿ ವೀಕ್ಷಕ",
+    "evidenceHeatmap": "ಸಾಕ್ಷ್ಯ ಹೀಟ್‌ಮ್ಯಾಪ್",
+    "officerHandover": "ಅಧಿಕಾರಿ ಹಸ್ತಾಂತರ",
+    "officerActivity": "ಅಧಿಕಾರಿ ಚಟುವಟಿಕೆ",
+    "networkGraph": "ನೆಟ್‌ವರ್ಕ್ ಗ್ರಾಫ್",
+    "voice": "ಧ್ವನಿ",
+    "camera": "ಕ್ಯಾಮೆರಾ",
+    "learning": "ಕಲಿಕೆ",
+    "bnssCompliance": "BNSS ಅನುಸರಣೆ",
+    "courtPrep": "ನ್ಯಾಯಾಲಯ ಸಿದ್ಧತೆ",
+    "postReview": "ನಂತರದ ಪರಿಶೀಲನೆ",
+    "maps": "ನಕ್ಷೆಗಳು",
+    "analytics": "ವಿಶ್ಲೇಷಣೆ",
+    "documents": "ದಾಖಲೆಗಳು",
+    "notifications": "ಅಧಿಸೂಚನೆಗಳು",
+    "activityFeed": "ಚಟುವಟಿಕೆ ಫೀಡ್",
+    "splitReplay": "ಸ್ಪ್ಲಿಟ್-ಸ್ಕ್ರೀನ್ ಮರುಪ್ಲೇ",
+    "mobileView": "ಮೊಬೈಲ್ ವೀಕ್ಷಣೆ",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "adminDashboard": "ನಿರ್ವಾಹಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "networkAnalysis": "ಅಪರಾಧ ಜಾಲ",
+    "patternAnalytics": "ಅಪರಾಧ ಮಾದರಿಗಳು",
+    "sociological": "ಸಾಮಾಜಿಕ ಒಳನೋಟಗಳು",
+    "offenderProfiling": "ಅಪರಾಧಿ ಪ್ರೊಫೈಲಿಂಗ್",
+    "decisionSupport": "ನಿರ್ಧಾರ ಬೆಂಬಲ",
+    "financialCrime": "ಆರ್ಥಿಕ ಅಪರಾಧ",
+    "forecasting": "ಮುನ್ಸೂಚನೆ ಮತ್ತು ಎಚ್ಚರಿಕೆಗಳು",
+    "auditLog": "ಲೆಕ್ಕಪರಿಶೋಧನೆ ದಾಖಲೆ"
+  },
+  "topbar": {
+    "role": "ಪಾತ್ರ",
+    "mode": "ಮೋಡ್",
+    "online": "ಆನ್‌ಲೈನ್",
+    "logout": "ಲಾಗ್ ಔಟ್",
+    "language": "ಭಾಷೆ",
+    "switchHint": "ಬದಲಾಯಿಸುವುದು ಆ ಪಾತ್ರದ ಡೆಮೊ ಖಾತೆಯಾಗಿ ಮರು-ದೃಢೀಕರಿಸುತ್ತದೆ — ಇದು ನಿಜವಾದ ಲಾಗಿನ್, ಕೇವಲ ಪ್ರದರ್ಶನ ಟಾಗಲ್ ಅಲ್ಲ."
+  },
+  "settings": {
+    "title": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "signedInOfficer": "ಸೈನ್ ಇನ್ ಆದ ಅಧಿಕಾರಿ",
+    "username": "ಬಳಕೆದಾರ ಹೆಸರು",
+    "role": "ಪಾತ್ರ",
+    "preferences": "ಆದ್ಯತೆಗಳು",
+    "theme": "ಥೀಮ್",
+    "dark": "ಡಾರ್ಕ್",
+    "language": "ಭಾಷೆ"
+  },
+  "chat": {
+    "title": "ವಿವರಿಸಬಹುದಾದ AI ಚಾಟ್",
+    "exportPdf": "PDF ರಫ್ತು",
+    "newConversation": "ಹೊಸ ಸಂಭಾಷಣೆ",
+    "placeholder": "ಆರೋಪಗಳು, ಸಾಕ್ಷ್ಯ, ಅಥವಾ ಪ್ರಕರಣದ ಆರೋಗ್ಯದ ಬಗ್ಗೆ ಕೇಳಿ...",
+    "send": "ಕಳುಹಿಸಿ",
+    "emptyHint": "\"ರವಿ ಏಕೆ ಅನುಮಾನಿತ?\", \"ವೈಟ್‌ಫೀಲ್ಡ್‌ನಲ್ಲಿ ಪ್ರಕರಣಗಳ ಪಟ್ಟಿ ಮಾಡಿ\" ಎಂದು ಕೇಳಿ, ಅಥವಾ ಕನ್ನಡದಲ್ಲಿ ಕೇಳಿ."
+  },
+  "voice": {
+    "title": "ಧ್ವನಿ ಸಹಾಯಕ"
+  }
+}

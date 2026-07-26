@@ -1,0 +1,74 @@
+{
+  "app": {
+    "title": "IKE — Crime Analytics Platform"
+  },
+  "nav": {
+    "section": "Navigation",
+    "dashboard": "Dashboard",
+    "timeline": "Timeline",
+    "replay": "Replay",
+    "reasoningLedger": "Reasoning Ledger",
+    "chat": "Chat",
+    "weakAssumptions": "Weak Assumptions",
+    "evidenceViewer": "Evidence Viewer",
+    "phoneForensics": "Phone Forensics",
+    "callAnalysis": "Call Analysis",
+    "cctvViewer": "CCTV Viewer",
+    "evidenceHeatmap": "Evidence Heatmap",
+    "officerHandover": "Officer Handover",
+    "officerActivity": "Officer Activity",
+    "networkGraph": "Network Graph",
+    "voice": "Voice",
+    "camera": "Camera",
+    "learning": "Learning",
+    "bnssCompliance": "BNSS Compliance",
+    "courtPrep": "Court Prep",
+    "postReview": "Post-Review",
+    "maps": "Maps",
+    "analytics": "Analytics",
+    "documents": "Documents",
+    "notifications": "Notifications",
+    "activityFeed": "Activity Feed",
+    "splitReplay": "Split-Screen Replay",
+    "mobileView": "Mobile View",
+    "settings": "Settings",
+    "adminDashboard": "Admin Dashboard",
+    "networkAnalysis": "Criminal Network",
+    "patternAnalytics": "Crime Patterns",
+    "sociological": "Sociological Insights",
+    "offenderProfiling": "Offender Profiling",
+    "decisionSupport": "Decision Support",
+    "financialCrime": "Financial Crime",
+    "forecasting": "Forecasting & Alerts",
+    "auditLog": "Audit Log"
+  },
+  "topbar": {
+    "role": "Role",
+    "mode": "Mode",
+    "online": "ONLINE",
+    "logout": "Logout",
+    "language": "Language",
+    "switchHint": "Switching re-authenticates as that role's demo account — a real login, not a display toggle."
+  },
+  "settings": {
+    "title": "Settings",
+    "signedInOfficer": "Signed-in Officer",
+    "username": "Username",
+    "role": "Role",
+    "preferences": "Preferences",
+    "theme": "Theme",
+    "dark": "Dark",
+    "language": "Language"
+  },
+  "chat": {
+    "title": "Explainable AI Chat",
+    "exportPdf": "Export PDF",
+    "newConversation": "New Conversation",
+    "placeholder": "Ask about claims, evidence, or case health...",
+    "send": "Send",
+    "emptyHint": "Try asking \"Why is Ravi a suspect?\", \"List cases in Whitefield\", or ask in Kannada."
+  },
+  "voice": {
+    "title": "Voice Assistant"
+  }
+}
